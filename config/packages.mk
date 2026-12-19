@@ -115,6 +115,15 @@ PRODUCT_PACKAGES += \
     NetworkStackOverlay \
     PermissionControllerOverlay
 
+ifneq ($(WITH_GMS),true)
+PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/halcyon/overlay/backup_transport
+PRODUCT_PACKAGE_OVERLAYS += vendor/halcyon/overlay/backup_transport
+
+PRODUCT_PACKAGES += \
+    Seedvault \
+    SeedvaultSettingsProviderOverlay
+endif
+
 # Procmem
 PRODUCT_PACKAGES_DEBUG += \
     procmem
