@@ -149,6 +149,8 @@ SOONG_CONFIG_halcyonGlobalVars += \
 # Soong bool variables
 SOONG_CONFIG_halcyonGlobalVars_spoof_first_api_level_32 := $(SPOOF_FIRST_API_LEVEL_32)
 
+-include vendor/enchanted/config.mk
+
 include vendor/halcyon/config/packages.mk
 
 include vendor/halcyon/config/version.mk
